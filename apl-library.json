@@ -1,0 +1,20 @@
+{
+  "name": "pyconwaysgame",
+  "package": "pyconwaysgame",
+  "version": "1.0.0",
+  "title": "مكتبة pyconwaysgame للغة APL",
+  "description": "مكتبة pyconwaysgame للغة APL. كلمات عربية للغة APL تلف حزمة pyconwaysgame.",
+  "entry": "pyconwaysgame_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyconwaysgame"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyconwaysgame"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyconwaysgame"
+}
